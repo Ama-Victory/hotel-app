@@ -1,0 +1,88 @@
+.headerBody{
+    height: 15vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.headerInner{
+    width: 97%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around; 
+}
+
+.headerLogo{
+    width: 10%;
+    height: 100%;
+    display: flex;
+     font-family: Poppins;
+font-size: 20px;
+font-weight: 400;
+    color: white;
+    justify-content: center;
+    align-items: center;
+}
+
+.headerNavs{
+    width: 60%;
+   
+    height: 100%;
+}
+
+.listTags{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    gap: 10%;
+    justify-content: center; 
+    align-items: center;
+    list-style: none;
+
+    >li{
+        font-family: Poppins;
+font-size: 20px;
+font-weight: 400;
+line-height: 36px;
+text-align: left;
+color: white;
+cursor: pointer;
+ } 
+}
+
+.headerForm{
+    width: 25%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+justify-content: center;
+gap: 10%;
+}
+
+.btnLogin{
+    width: 120px;
+    height: 40px;
+background: #1D1C1C;
+    border-radius: 10px;
+    color: white;
+    font-family: poppins;
+font-size: 20px;
+font-weight: 300;
+cursor: pointer;
+}
+
+.btnSignUp{
+    width: 120px;
+    height: 40px;
+background: linear-gradient(90.18deg, rgba(217, 217, 217, 0.43) 0.08%, rgba(217, 217, 217, 0.301) 99.84%);
+
+    border-radius: 10px;
+    border: 1px solid white;
+    color: white;
+    font-family: poppins;
+    font-size: 20px;
+font-weight: 300;
+cursor: pointer;
+
+}

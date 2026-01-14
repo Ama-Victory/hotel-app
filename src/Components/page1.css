@@ -1,0 +1,181 @@
+.Page1Body {
+  width: 100%;
+  height: 800px;
+  background: linear-gradient(
+    126.63deg,
+    #0e0e0e 1.29%,
+    rgba(14, 14, 14, 0.52) 94.86%
+  );
+  display: flex;
+  justify-content: center;
+}
+
+.page1Inner {
+  width: 97%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
+
+.page1Div {
+  width: 100%;
+  height: 15%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: center;
+  font-family: Poppins;
+
+  > h1 {
+    font-family: Rajdhani;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 30.62px;
+    color: white;
+  }
+
+  > p {
+    color: white;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 87px;
+
+    > span {
+      color: #a19207;
+      font-family: Poppins;
+      font-size: 40px;
+      font-weight: 400;
+      line-height: 87px;
+    }
+  }
+}
+
+.RoomsContainer {
+  width: 96%;
+  height: 80%;
+  background: #000;
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+.Room1Page {
+  width: 30%;
+  height: 100%;
+  /* background: red; */
+  display: flex;
+  gap: 10px;
+  /* align-items: center; */
+  flex-direction: column;
+}
+.Room1Img {
+  width: 95%;
+  height: 43%;
+  background: pink;
+  display: flex;
+  align-items: end;
+
+  background-image: url("../assets/BlueRoom.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.Room1ImgBtn {
+  width: 140px;
+  height: 40px;
+  font-family: Poppins;
+  /* font-size: 15px; */
+  font-weight: 400;
+  margin: 5px;
+  border-radius: 10px;
+  color: #d1cbcb;
+  background: linear-gradient(
+    90.18deg,
+    rgba(217, 217, 217, 0.43) 0.08%,
+    rgba(217, 217, 217, 0.301) 99.84%
+  );
+  border: 2px solid #dfb97f;
+}
+
+.Room1ImgText1 {
+  width: 95%;
+  height: 10%;
+  background-color: green;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  font-size: 12px;
+  font-family: Poppins;
+  color: #ffffff;
+  padding: 5px;
+}
+
+.smallRoomText {
+  display: flex;
+  justify-content: space-between;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 30px;
+}
+
+.smallBookText {
+  color: #a19207;
+}
+
+.Room2Img {
+  width: 95%;
+  height: 43%;
+  background: pink;
+  display: flex;
+  align-items: end;
+  background-image: url("../assets/GoldRoom.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.Room2Page {
+  width: 25%;
+  height: 100%;
+  background: yellow;
+  background-image: url("../assets/Room2.svg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  align-items: end;
+}
+
+
+.Room3Page {
+  width: 30%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: pink;
+}
+
+.Room3Img1{
+  width: 100%;
+  height: 43%;
+  background:gray;
+   display: flex;
+   justify-content: center;
+  /* background-image: url(../assets/Whitebed1.svg);
+  background-repeat: no-repeat;
+  background-size: cover; */
+}
+.whitebed1{
+  width: 85%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+
+}
+
+.whitebed{
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
